@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rama Albashir, Researcher and Translator</title>
+<meta name="claude:search" content="A portfolio website for Rama Albashir, a researcher, translator and editor in politics and European affairs. Visitors read about her, her research, experience and contact links, in dark or light mode.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Libre+Caslon+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dock.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="nav">
+  <a class="brand" href="#home">Rama Albashir</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact me</a>
+  </nav>
+  <button id="theme">Light mode</button>
+</header>
+<main>
+<section id="home">
+<div class="hero"><h1>Rama Albashir</h1><p>Researcher in politics, international relations and European affairs. Translator and editor.</p></div>
+<div id="expand"></div>
+</section>
+<section id="about" class="wrap split reveal">
+<div><h2>About</h2>
+<p>I am a Jordanian researcher, translator and editor working across social sciences, politics, psychology and international relations.</p>
+<p>I have lived and studied in Europe, and my research focuses on youth in Jordan, EU-Jordan relations and European security.</p>
+<p><strong>Languages:</strong> Arabic (native), English (C1), French (B2)</p>
+<p><strong>Skills:</strong> policy research, translation, editing, briefing writing, scriptwriting, stakeholder engagement</p></div>
+<div><h2>Education</h2><ol class="timeline">
+<li><time>Ongoing, exchange semester</time><h3>Master in International Governance and Diplomacy</h3><p>Sciences Po, Paris</p></li>
+<li><time>2025 to 2026</time><h3>Advanced Master’s in European Interdisciplinary Studies</h3><p>College of Europe, Warsaw</p></li>
+<li><time>2025 to present</time><h3>Master of Arts in Diplomatic Studies</h3><p>University of Jordan, GPA 3.92/4.00</p></li>
+<li><time>2020 to 2024</time><h3>BA in English and French Languages and Literature</h3><p>University of Jordan</p></li>
+<li><time>2023 to 2024</time><h3>Diploma in Screenwriting</h3><p>Institute of Fine Arts, Amman</p></li>
+</ol></div>
+</section>
+<section id="projects" class="wrap reveal"><h2>Projects and research</h2><div class="grid">
+<article class="file"><span>Master’s thesis</span><h3>Soft power diplomacy and youth perceptions</h3><p>Perceptions towards the EU in the Southern Neighbourhood: the cases of Jordan and Tunisia. Deposited in the College of Europe Library.</p></article>
+<article class="file"><span>Youth dialogue</span><h3>EU Jeel Connector</h3><p>Representing youth perspectives in dialogue with EU Ambassadors and European institutions.</p></article>
+<article class="file"><span>Study visits</span><h3>Security in Finland and Sweden</h3><p>High-level briefings on foreign, security and defence policy, plus the EU Connect Summit in Brussels.</p></article>
+</div></section>
+<section id="experience" class="wrap reveal"><h2>Experience</h2><ol class="timeline">
+<li><time>2022 to present</time><h3>Youth Representative, EU Jeel Connector</h3><p>Leaders of Tomorrow Programme, Amman</p></li>
+<li><time>2025</time><h3>Scriptwriter</h3><p>Steps Communications. Scripts adapted to different audiences and formats.</p></li>
+<li><time>2024</time><h3>Trainee Translator</h3><p>The Jordan Times. Arabic to English translation, writing and editing.</p></li>
+<li><time>2024</time><h3>Translation and Research Intern</h3><p>Royal Institute for Interfaith Studies. Over 150 hours of Arabic–English and Arabic–French translation.</p></li>
+</ol></section>
+  <section id="contact" class="wrap reveal">
+    <h2>Contact me</h2>
+    <div id="dock"></div>
+    <p class="links"><a href="mailto:albasheerrama@gmail.com">albasheerrama@gmail.com</a></p>
+    <form id="form">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="button" id="send" class="btn">Write email</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="wrap">© 2026 Rama Albashir, Amman, Jordan</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="app.js"></script>
+<script src="dock.js"></script>
+</body>
+</html>
